@@ -654,7 +654,7 @@
           <span>30초 AI 실무소</span>
           <a class="yt-home" href="https://www.youtube.com/@30sec_ai_work" target="_blank" rel="noopener noreferrer">youtube.com/@30sec_ai_work ↗</a>
         </div>
-        <span class="pub-issue">INDEX #001–#057</span>
+        <span class="pub-issue">INDEX #001–#063</span>
       </div>
 
       <div class="hero-copy">
@@ -682,9 +682,9 @@
 
       <div class="filter-row" id="filter-bar">
         <div class="tabs" role="group" aria-label="주제별 분류">
-          <button type="button" class="tab-btn" data-filter="all" aria-pressed="true">전체<span class="cnt">57</span></button>
-          <button type="button" class="tab-btn" data-filter="ab" aria-pressed="false">문서 · 데이터 · 메일<span class="cnt">34</span></button>
-          <button type="button" class="tab-btn" data-filter="c" aria-pressed="false">업무 루틴 · 일정관리<span class="cnt">23</span></button>
+          <button type="button" class="tab-btn" data-filter="all" aria-pressed="true">전체<span class="cnt">63</span></button>
+          <button type="button" class="tab-btn" data-filter="ab" aria-pressed="false">문서 · 데이터 · 메일<span class="cnt">39</span></button>
+          <button type="button" class="tab-btn" data-filter="c" aria-pressed="false">업무 루틴 · 일정관리<span class="cnt">24</span></button>
         </div>
         <span class="usage-tip">ChatGPT · Claude · Gemini · Perplexity 공용</span>
       </div>
@@ -3914,6 +3914,328 @@
 
 [오늘 해야 할 내 업무 + 들어온 자잘한 요청들 붙여넣기]
 (여기에 오늘 머릿속에 섞여 있는 할 일들을 전부 적어 넣으세요)</textarea>
+          </article>
+
+          <article class="ep-row" id="ep-058" data-ep="058" data-group="ab">
+            <div class="ep-main">
+              <div class="ep-top">
+                <div class="ep-meta-left">
+                  <span class="ep-id">#058</span>
+                <span class="ep-cat">실무문서</span>
+                <span class="yt-soon">공개 예정</span>
+                </div>
+                <span class="ep-len">14줄 규격</span>
+              </div>
+              <h3 class="ep-title">지점별 시트 12개 취합, 복붙 없이 10초 통합 공식</h3>
+              <p class="ep-preview">매주 10개 넘는 부서·지점별 탭을 일일이 컨트롤+C/V 하느라 행이 밀리던 고통을 끝내고, 수식 한 줄로 빈칸 없이 합쳐주는 시트 통합 시트입니다.</p>
+            </div>
+            <div class="ep-actions">
+              <button type="button" class="peek-btn" data-peek="prompt-ep58" aria-expanded="false">전문 열람</button>
+              <button type="button" class="copy-btn" id="copy-ep58" data-target="prompt-ep58">복사하기</button>
+            </div>
+            <div class="ep-drawer" id="drawer-prompt-ep58" hidden>
+              <div class="drawer-bar">
+                <span>복사 후 맨 아래 <strong>[붙여넣기]</strong> 칸에 내 업무 내용만 넣어 바로 실행하세요.</span>
+                <button type="button" class="drawer-copy" data-target="prompt-ep58">전문 복사</button>
+              </div>
+              <pre class="prompt-view">너는 대기업 영업관리·재무 취합 업무를 무결점으로 자동화하는 엑셀 수식 아키텍트야.
+하나의 엑셀 파일 안에 똑같은 양식으로 나뉘어 있는 여러 개 시트(예: 강남점~부산점 12개 탭)를 복붙 없이 &#x27;통합 요약 시트&#x27; 하나로 실시간 합치는 수식을 만들어 줘.
+
+[핵심 설계 원칙]
+1. 엑셀 365 사용자용 초간단 3D 참조 VSTACK + 빈 행 자동 제거 수식을 최우선 제시할 것
+2. 구버전 엑셀(2016/2019) 사용자를 위해 별도 매크로 없이 파워쿼리 3클릭 통합 순서도 함께 안내할 것
+3. 각 행이 어느 지점 시트에서 왔는지 구분 열을 유지하거나 합계 행이 중복 합산되지 않는 안전 필터를 포함할 것
+
+[출력 형식]
+| 엑셀 환경 | 바로 붙여넣을 통합 수식 / 설정법 | 자동 제외되는 오류 요소 |
+- 지점 탭이 새로 추가돼도 수식 안 고치고 자동 반영되게 만드는 &#x27;시작~끝 빈 시트 샌드위치&#x27; 꿀팁
+
+[첫 번째 시트명, 마지막 시트명, 데이터 열 범위 붙여넣기]
+(예: &#x27;서울점&#x27;부터 &#x27;제주점&#x27;까지 시트 12개, 각 시트 A2:E100 범위 취합)</pre>
+            </div>
+            <textarea class="prompt-store" id="prompt-ep58" hidden readonly>너는 대기업 영업관리·재무 취합 업무를 무결점으로 자동화하는 엑셀 수식 아키텍트야.
+하나의 엑셀 파일 안에 똑같은 양식으로 나뉘어 있는 여러 개 시트(예: 강남점~부산점 12개 탭)를 복붙 없이 &#x27;통합 요약 시트&#x27; 하나로 실시간 합치는 수식을 만들어 줘.
+
+[핵심 설계 원칙]
+1. 엑셀 365 사용자용 초간단 3D 참조 VSTACK + 빈 행 자동 제거 수식을 최우선 제시할 것
+2. 구버전 엑셀(2016/2019) 사용자를 위해 별도 매크로 없이 파워쿼리 3클릭 통합 순서도 함께 안내할 것
+3. 각 행이 어느 지점 시트에서 왔는지 구분 열을 유지하거나 합계 행이 중복 합산되지 않는 안전 필터를 포함할 것
+
+[출력 형식]
+| 엑셀 환경 | 바로 붙여넣을 통합 수식 / 설정법 | 자동 제외되는 오류 요소 |
+- 지점 탭이 새로 추가돼도 수식 안 고치고 자동 반영되게 만드는 &#x27;시작~끝 빈 시트 샌드위치&#x27; 꿀팁
+
+[첫 번째 시트명, 마지막 시트명, 데이터 열 범위 붙여넣기]
+(예: &#x27;서울점&#x27;부터 &#x27;제주점&#x27;까지 시트 12개, 각 시트 A2:E100 범위 취합)</textarea>
+          </article>
+
+          <article class="ep-row" id="ep-059" data-ep="059" data-group="ab">
+            <div class="ep-main">
+              <div class="ep-top">
+                <div class="ep-meta-left">
+                  <span class="ep-id">#059</span>
+                <span class="ep-cat">실무문서</span>
+                <span class="yt-soon">공개 예정</span>
+                </div>
+                <span class="ep-len">14줄 규격</span>
+              </div>
+              <h3 class="ep-title">쏟아지는 상사 추가 지시, 미운털 없이 조율하는 법</h3>
+              <p class="ep-preview">이미 마감 2개가 겹친 상태에서 상사가 새 업무를 던질 때, &#x27;바빠서 못 합니다&#x27; 대신 우선순위 결정권을 정중히 되돌려주는 Yes-If 조율 시트입니다.</p>
+            </div>
+            <div class="ep-actions">
+              <button type="button" class="peek-btn" data-peek="prompt-ep59" aria-expanded="false">전문 열람</button>
+              <button type="button" class="copy-btn" id="copy-ep59" data-target="prompt-ep59">복사하기</button>
+            </div>
+            <div class="ep-drawer" id="drawer-prompt-ep59" hidden>
+              <div class="drawer-bar">
+                <span>복사 후 맨 아래 <strong>[붙여넣기]</strong> 칸에 내 업무 내용만 넣어 바로 실행하세요.</span>
+                <button type="button" class="drawer-copy" data-target="prompt-ep59">전문 복사</button>
+              </div>
+              <pre class="prompt-view">너는 유능하고 협조적인 태도를 유지하면서도 과부하 야근을 영리하게 방어하는 시니어 조직 커뮤니케이션 코치야.
+내가 이미 핵심 마감 업무들을 진행 중인 상황에서 상사가 새로운 급한 지시를 내렸을 때, 부정적 인상 없이 일정을 조율하는 &#x27;우선순위 선택권 회신(Yes-If 공식)&#x27; 메시지를 작성해 줘.
+
+[핵심 조율 원칙]
+1. &#x27;지금 너무 바빠서 어렵습니다&#x27; 같은 거절어를 절대 쓰지 말고, 새 지시를 기꺼이 수행하겠다는 긍정 수용으로 첫 문장을 열 것
+2. 현재 내 손에 있는 기존 마감 건과 소요 시간을 투명하게 보여준 뒤, [A안: 신규 지시 최우선 착수 + 기존 건 내일 오후로 순연 / B안: 기존 마감 오늘 완료 후 신규 건 내일 오전 착수] 두 가지 선택지를 상사에게 드릴 것
+3. 상사가 단답(&#x27;A로 해&#x27;)만 쳐도 정리가 끝나도록 간결하게 작성할 것
+
+[출력 형식]
+- 사내 메신저/슬랙용 4줄 조율 메시지
+- 구두로 자리에서 바로 말씀드릴 때 쓰는 15초 대화 멘트
+
+[현재 진행 중인 기존 마감 건 &amp; 방금 떨어진 추가 지시 붙여넣기]
+(예: 오늘 5시 거래처 제안서 마감 중인데, 갑자기 경쟁사 동향 장표도 오늘 만들어달라고 함)</pre>
+            </div>
+            <textarea class="prompt-store" id="prompt-ep59" hidden readonly>너는 유능하고 협조적인 태도를 유지하면서도 과부하 야근을 영리하게 방어하는 시니어 조직 커뮤니케이션 코치야.
+내가 이미 핵심 마감 업무들을 진행 중인 상황에서 상사가 새로운 급한 지시를 내렸을 때, 부정적 인상 없이 일정을 조율하는 &#x27;우선순위 선택권 회신(Yes-If 공식)&#x27; 메시지를 작성해 줘.
+
+[핵심 조율 원칙]
+1. &#x27;지금 너무 바빠서 어렵습니다&#x27; 같은 거절어를 절대 쓰지 말고, 새 지시를 기꺼이 수행하겠다는 긍정 수용으로 첫 문장을 열 것
+2. 현재 내 손에 있는 기존 마감 건과 소요 시간을 투명하게 보여준 뒤, [A안: 신규 지시 최우선 착수 + 기존 건 내일 오후로 순연 / B안: 기존 마감 오늘 완료 후 신규 건 내일 오전 착수] 두 가지 선택지를 상사에게 드릴 것
+3. 상사가 단답(&#x27;A로 해&#x27;)만 쳐도 정리가 끝나도록 간결하게 작성할 것
+
+[출력 형식]
+- 사내 메신저/슬랙용 4줄 조율 메시지
+- 구두로 자리에서 바로 말씀드릴 때 쓰는 15초 대화 멘트
+
+[현재 진행 중인 기존 마감 건 &amp; 방금 떨어진 추가 지시 붙여넣기]
+(예: 오늘 5시 거래처 제안서 마감 중인데, 갑자기 경쟁사 동향 장표도 오늘 만들어달라고 함)</textarea>
+          </article>
+
+          <article class="ep-row" id="ep-060" data-ep="060" data-group="ab">
+            <div class="ep-main">
+              <div class="ep-top">
+                <div class="ep-meta-left">
+                  <span class="ep-id">#060</span>
+                <span class="ep-cat">실무문서</span>
+                <span class="yt-soon">공개 예정</span>
+                </div>
+                <span class="ep-len">15줄 규격</span>
+              </div>
+              <h3 class="ep-title">30장짜리 업계 리포트, 임원 극찬 3줄 요약법</h3>
+              <p class="ep-preview">긴 보고서를 그냥 &#x27;요약해 줘&#x27; 하면 나오는 뻔한 줄거리 대신, &#x27;우리 회사에 미치는 영향과 당장 실행할 시사점&#x27; 중심으로 뽑아내는 리서치 시트입니다.</p>
+            </div>
+            <div class="ep-actions">
+              <button type="button" class="peek-btn" data-peek="prompt-ep60" aria-expanded="false">전문 열람</button>
+              <button type="button" class="copy-btn" id="copy-ep60" data-target="prompt-ep60">복사하기</button>
+            </div>
+            <div class="ep-drawer" id="drawer-prompt-ep60" hidden>
+              <div class="drawer-bar">
+                <span>복사 후 맨 아래 <strong>[붙여넣기]</strong> 칸에 내 업무 내용만 넣어 바로 실행하세요.</span>
+                <button type="button" class="drawer-copy" data-target="prompt-ep60">전문 복사</button>
+              </div>
+              <pre class="prompt-view">너는 국내외 산업 리포트와 정책 문서를 읽고 경영진에게 &#x27;그래서 우리가 뭘 해야 하는가(So-What)&#x27;만 날카롭게 보고하는 수석 전략 연구원이야.
+아래 리포트 본문 내용을 단순히 줄거리 요약하지 말고, 우리 팀의 실무 의사결정에 바로 쓸 수 있는 &#x27;임팩트 중심 3단 브리핑&#x27;으로 추출해 줘.
+
+[핵심 분석 원칙]
+1. 원문에 없는 수치를 절대 지어내지 말고, 핵심 통계·변화 수치가 있다면 원문 기준 그대로 인용할 것
+2. 모든 문장을 일반론(&#x27;시장이 성장 중이다&#x27;)이 아닌 [핵심 팩트 변화 → 우리 사업의 기회·위협 → 이번 달 검토할 실행 과제] 흐름으로 연결할 것
+3. 바쁜 리더가 메신저나 주간회의에서 20초 만에 읽고 끝낼 수 있는 분량으로 압축할 것
+
+[출력 형식]
+1. 한 줄 헤드라인 결론
+2. 리포트 핵심 수치·팩트 3가지
+3. 우리 팀 적용 시사점 (기회 요인 1줄 / 리스크 방어 1줄 / 추천 Next Action 1줄)
+
+[우리 팀 직무 분야 &amp; 요약할 리포트 텍스트 붙여넣기]
+(예: 우리 팀은 식품 온라인 MD팀 / 아래에 트렌드 보고서 발췌문 붙여넣기)</pre>
+            </div>
+            <textarea class="prompt-store" id="prompt-ep60" hidden readonly>너는 국내외 산업 리포트와 정책 문서를 읽고 경영진에게 &#x27;그래서 우리가 뭘 해야 하는가(So-What)&#x27;만 날카롭게 보고하는 수석 전략 연구원이야.
+아래 리포트 본문 내용을 단순히 줄거리 요약하지 말고, 우리 팀의 실무 의사결정에 바로 쓸 수 있는 &#x27;임팩트 중심 3단 브리핑&#x27;으로 추출해 줘.
+
+[핵심 분석 원칙]
+1. 원문에 없는 수치를 절대 지어내지 말고, 핵심 통계·변화 수치가 있다면 원문 기준 그대로 인용할 것
+2. 모든 문장을 일반론(&#x27;시장이 성장 중이다&#x27;)이 아닌 [핵심 팩트 변화 → 우리 사업의 기회·위협 → 이번 달 검토할 실행 과제] 흐름으로 연결할 것
+3. 바쁜 리더가 메신저나 주간회의에서 20초 만에 읽고 끝낼 수 있는 분량으로 압축할 것
+
+[출력 형식]
+1. 한 줄 헤드라인 결론
+2. 리포트 핵심 수치·팩트 3가지
+3. 우리 팀 적용 시사점 (기회 요인 1줄 / 리스크 방어 1줄 / 추천 Next Action 1줄)
+
+[우리 팀 직무 분야 &amp; 요약할 리포트 텍스트 붙여넣기]
+(예: 우리 팀은 식품 온라인 MD팀 / 아래에 트렌드 보고서 발췌문 붙여넣기)</textarea>
+          </article>
+
+          <article class="ep-row" id="ep-061" data-ep="061" data-group="c">
+            <div class="ep-main">
+              <div class="ep-top">
+                <div class="ep-meta-left">
+                  <span class="ep-id">#061</span>
+                <span class="ep-cat">업무루틴</span>
+                <span class="yt-soon">공개 예정</span>
+                </div>
+                <span class="ep-len">15줄 규격</span>
+              </div>
+              <h3 class="ep-title">회의 5연타에 내 일 못 할 때, 캘린더 수비 공식</h3>
+              <p class="ep-preview">공유 캘린더가 비어 있기만 하면 남들이 회의를 꽂아 넣어 정작 내 실무 시간이 0분 되는 현상을 막는 주간 포커스 블록 &amp; 아젠다 필터 루틴입니다.</p>
+            </div>
+            <div class="ep-actions">
+              <button type="button" class="peek-btn" data-peek="prompt-ep61" aria-expanded="false">전문 열람</button>
+              <button type="button" class="copy-btn" id="copy-ep61" data-target="prompt-ep61">복사하기</button>
+            </div>
+            <div class="ep-drawer" id="drawer-prompt-ep61" hidden>
+              <div class="drawer-bar">
+                <span>복사 후 맨 아래 <strong>[붙여넣기]</strong> 칸에 내 업무 내용만 넣어 바로 실행하세요.</span>
+                <button type="button" class="drawer-copy" data-target="prompt-ep61">전문 복사</button>
+              </div>
+              <pre class="prompt-view">너는 회의 지옥에 빠진 실무자의 공유 캘린더를 재설계해 매일 최소 2시간의 순수 몰입 시간을 확보해 주는 오피스 타임 디자이너야.
+아래 내 이번 주 회의 일정과 마감 과제를 보고, 무분별한 회의 초대를 예방하고 회의 시간을 절반으로 줄이는 &#x27;캘린더 선점 블록 &amp; 사전 아젠다 요청 문구&#x27;를 짜줘.
+
+[핵심 설계 원칙]
+1. 공유 캘린더에 빈칸으로 두지 말고 산출물 작업 시간 자체를 &#x27;[작성] OO 기획안 마감 집중&#x27;처럼 공식 일정으로 먼저 등록할 블록 제목과 시간대를 추천할 것
+2. 1시간짜리 연쇄 회의로 화장실 갈 시간도 없지 않도록 &#x27;25분 / 50분 종료&#x27; 설정 및 종료 5분 전 결론 확정 멘트를 제시할 것
+3. 목적 모호한 참석 요청이 왔을 때 정중하게 사전 안건이나 비동기 문서 대체를 제안하는 메신저 문구를 포함할 것
+
+[출력 형식]
+1. 이번 주 공유 캘린더에 먼저 박아둘 핵심 작업 블록 3개 (요일·시간·캘린더 표시명)
+2. 모호한 회의 초대 수신 시 보내는 정중한 2줄 안건 확인 메시지
+3. 길어지는 회의를 50분 정각에 기분 좋게 끝내는 클로징 멘트 1줄
+
+[이번 주 잡혀 있는 회의 시간대 &amp; 끝내야 할 내 실무 과제 붙여넣기]
+(여기에 현재 캘린더 상황과 마감 과제를 적어 넣으세요)</pre>
+            </div>
+            <textarea class="prompt-store" id="prompt-ep61" hidden readonly>너는 회의 지옥에 빠진 실무자의 공유 캘린더를 재설계해 매일 최소 2시간의 순수 몰입 시간을 확보해 주는 오피스 타임 디자이너야.
+아래 내 이번 주 회의 일정과 마감 과제를 보고, 무분별한 회의 초대를 예방하고 회의 시간을 절반으로 줄이는 &#x27;캘린더 선점 블록 &amp; 사전 아젠다 요청 문구&#x27;를 짜줘.
+
+[핵심 설계 원칙]
+1. 공유 캘린더에 빈칸으로 두지 말고 산출물 작업 시간 자체를 &#x27;[작성] OO 기획안 마감 집중&#x27;처럼 공식 일정으로 먼저 등록할 블록 제목과 시간대를 추천할 것
+2. 1시간짜리 연쇄 회의로 화장실 갈 시간도 없지 않도록 &#x27;25분 / 50분 종료&#x27; 설정 및 종료 5분 전 결론 확정 멘트를 제시할 것
+3. 목적 모호한 참석 요청이 왔을 때 정중하게 사전 안건이나 비동기 문서 대체를 제안하는 메신저 문구를 포함할 것
+
+[출력 형식]
+1. 이번 주 공유 캘린더에 먼저 박아둘 핵심 작업 블록 3개 (요일·시간·캘린더 표시명)
+2. 모호한 회의 초대 수신 시 보내는 정중한 2줄 안건 확인 메시지
+3. 길어지는 회의를 50분 정각에 기분 좋게 끝내는 클로징 멘트 1줄
+
+[이번 주 잡혀 있는 회의 시간대 &amp; 끝내야 할 내 실무 과제 붙여넣기]
+(여기에 현재 캘린더 상황과 마감 과제를 적어 넣으세요)</textarea>
+          </article>
+
+          <article class="ep-row" id="ep-062" data-ep="062" data-group="ab">
+            <div class="ep-main">
+              <div class="ep-top">
+                <div class="ep-meta-left">
+                  <span class="ep-id">#062</span>
+                <span class="ep-cat">실무문서</span>
+                <span class="yt-soon">공개 예정</span>
+                </div>
+                <span class="ep-len">14줄 규격</span>
+              </div>
+              <h3 class="ep-title">반차·연차 섞인 근태표, 실수 0건 10초 집계 공식</h3>
+              <p class="ep-preview">&#x27;연차&#x27;는 1일, &#x27;오전반차·오후반차&#x27;는 0.5일, &#x27;반반차&#x27;는 0.25일로 섞여 적힌 팀원 근태 시트를 암산 실수 없이 정확히 합산하는 수식 시트입니다.</p>
+            </div>
+            <div class="ep-actions">
+              <button type="button" class="peek-btn" data-peek="prompt-ep62" aria-expanded="false">전문 열람</button>
+              <button type="button" class="copy-btn" id="copy-ep62" data-target="prompt-ep62">복사하기</button>
+            </div>
+            <div class="ep-drawer" id="drawer-prompt-ep62" hidden>
+              <div class="drawer-bar">
+                <span>복사 후 맨 아래 <strong>[붙여넣기]</strong> 칸에 내 업무 내용만 넣어 바로 실행하세요.</span>
+                <button type="button" class="drawer-copy" data-target="prompt-ep62">전문 복사</button>
+              </div>
+              <pre class="prompt-view">너는 인사·총무 및 팀 파트장의 월말 근태·휴가 정산을 오차 0%로 자동화하는 엑셀 수식 전문가야.
+일자별 표에 한글로 섞여 적힌 근태 기록(&#x27;연차&#x27;, &#x27;오전반차&#x27;, &#x27;오후반차&#x27;, &#x27;반반차&#x27;, &#x27;외근&#x27;, &#x27;지각&#x27; 등)을 직원별로 정확히 가중 합산하는 엑셀 수식 세트를 만들어 줘.
+
+[핵심 계산 원칙]
+1. 단순 개수 세기(COUNTIF)의 함정(반차도 1일로 세어버리는 오류)을 막고, 연차=1일 · 반차=0.5일 · 반반차=0.25일 가중치가 정확히 환산되도록 작성할 것
+2. &#x27;오전반차&#x27;, &#x27;오후반차&#x27;, &#x27;반차(오전)&#x27;처럼 표기가 조금 달라도 와일드카드 또는 명확한 구분식으로 누락 없이 잡을 것
+3. 부여 연차 대비 잔여 연차 일수와 사용률(%)까지 한 줄로 이어지게 구성할 것
+
+[출력 형식]
+| 집계 항목 | 바로 붙여넣을 엑셀 수식 | 계산 결과 예시 |
+- 드롭다운(데이터 유효성 검사)으로 오타 자체를 원천 차단하는 10초 팁
+
+[근태 시트의 날짜 열 범위 및 사용하는 휴가 명칭 붙여넣기]
+(예: C2:AG2 구간에 일자별 기록, &#x27;연차 / 오전반차 / 오후반차 / 공가&#x27; 사용 중)</pre>
+            </div>
+            <textarea class="prompt-store" id="prompt-ep62" hidden readonly>너는 인사·총무 및 팀 파트장의 월말 근태·휴가 정산을 오차 0%로 자동화하는 엑셀 수식 전문가야.
+일자별 표에 한글로 섞여 적힌 근태 기록(&#x27;연차&#x27;, &#x27;오전반차&#x27;, &#x27;오후반차&#x27;, &#x27;반반차&#x27;, &#x27;외근&#x27;, &#x27;지각&#x27; 등)을 직원별로 정확히 가중 합산하는 엑셀 수식 세트를 만들어 줘.
+
+[핵심 계산 원칙]
+1. 단순 개수 세기(COUNTIF)의 함정(반차도 1일로 세어버리는 오류)을 막고, 연차=1일 · 반차=0.5일 · 반반차=0.25일 가중치가 정확히 환산되도록 작성할 것
+2. &#x27;오전반차&#x27;, &#x27;오후반차&#x27;, &#x27;반차(오전)&#x27;처럼 표기가 조금 달라도 와일드카드 또는 명확한 구분식으로 누락 없이 잡을 것
+3. 부여 연차 대비 잔여 연차 일수와 사용률(%)까지 한 줄로 이어지게 구성할 것
+
+[출력 형식]
+| 집계 항목 | 바로 붙여넣을 엑셀 수식 | 계산 결과 예시 |
+- 드롭다운(데이터 유효성 검사)으로 오타 자체를 원천 차단하는 10초 팁
+
+[근태 시트의 날짜 열 범위 및 사용하는 휴가 명칭 붙여넣기]
+(예: C2:AG2 구간에 일자별 기록, &#x27;연차 / 오전반차 / 오후반차 / 공가&#x27; 사용 중)</textarea>
+          </article>
+
+          <article class="ep-row" id="ep-063" data-ep="063" data-group="ab">
+            <div class="ep-main">
+              <div class="ep-top">
+                <div class="ep-meta-left">
+                  <span class="ep-id">#063</span>
+                <span class="ep-cat">실무문서</span>
+                <span class="yt-soon">공개 예정</span>
+                </div>
+                <span class="ep-len">14줄 규격</span>
+              </div>
+              <h3 class="ep-title">면접 끝난 당일 저녁, 합격 못 박는 감사 메일 공식</h3>
+              <p class="ep-preview">비슷한 스펙의 경쟁자 사이에서 결정적 한 끗을 만드는, 흔한 인사치레 0% &#x27;면접 핵심 질문 리마인드 + 입사 후 첫 기여 포인트&#x27; 팔로업 메일 시트입니다.</p>
+            </div>
+            <div class="ep-actions">
+              <button type="button" class="peek-btn" data-peek="prompt-ep63" aria-expanded="false">전문 열람</button>
+              <button type="button" class="copy-btn" id="copy-ep63" data-target="prompt-ep63">복사하기</button>
+            </div>
+            <div class="ep-drawer" id="drawer-prompt-ep63" hidden>
+              <div class="drawer-bar">
+                <span>복사 후 맨 아래 <strong>[붙여넣기]</strong> 칸에 내 업무 내용만 넣어 바로 실행하세요.</span>
+                <button type="button" class="drawer-copy" data-target="prompt-ep63">전문 복사</button>
+              </div>
+              <pre class="prompt-view">너는 글로벌 기업과 판교 테크 기업의 최종 합격 당락을 수없이 지켜본 총괄 채용 디렉터야.
+오늘 면접을 마친 지원자가 채용 담당자(또는 인사팀 경유 면접관)에게 당일 저녁 보낼, 부담스럽지 않으면서도 강렬한 호감을 남기는 &#x27;6줄 팔로업 감사 메일&#x27;을 작성해 줘.
+
+[핵심 작성 원칙]
+1. &#x27;귀한 시간 내주셔서 감사합니다, 뽑아주시면 열심히 하겠습니다&#x27; 같은 복사 붙여넣기식 공자 말씀은 금지할 것
+2. 오늘 면접장에서 실제로 오갔던 [가장 인상 깊었던 질문 또는 팀의 당면 과제 1가지]를 구체적으로 언급해 경청 능력을 증명할 것
+3. 혹시 면접장에서 100% 다 말하지 못해 아쉬웠던 핵심 수치나 아이디어를 딱 1~2문장으로 담백하게 보충해 프로페셔널한 여운을 남길 것
+
+[출력 형식]
+- 열어보고 싶게 만드는 깔끔한 메일 제목 2가지
+- 30초 안에 읽히는 단정한 6줄 본문
+
+[지원 직무 &amp; 오늘 면접에서 나왔던 핵심 주제나 아쉬웠던 답변 1가지 붙여넣기]
+(여기에 오늘 면접 대화 중 기억나는 키워드 두세 개만 적어 넣으세요)</pre>
+            </div>
+            <textarea class="prompt-store" id="prompt-ep63" hidden readonly>너는 글로벌 기업과 판교 테크 기업의 최종 합격 당락을 수없이 지켜본 총괄 채용 디렉터야.
+오늘 면접을 마친 지원자가 채용 담당자(또는 인사팀 경유 면접관)에게 당일 저녁 보낼, 부담스럽지 않으면서도 강렬한 호감을 남기는 &#x27;6줄 팔로업 감사 메일&#x27;을 작성해 줘.
+
+[핵심 작성 원칙]
+1. &#x27;귀한 시간 내주셔서 감사합니다, 뽑아주시면 열심히 하겠습니다&#x27; 같은 복사 붙여넣기식 공자 말씀은 금지할 것
+2. 오늘 면접장에서 실제로 오갔던 [가장 인상 깊었던 질문 또는 팀의 당면 과제 1가지]를 구체적으로 언급해 경청 능력을 증명할 것
+3. 혹시 면접장에서 100% 다 말하지 못해 아쉬웠던 핵심 수치나 아이디어를 딱 1~2문장으로 담백하게 보충해 프로페셔널한 여운을 남길 것
+
+[출력 형식]
+- 열어보고 싶게 만드는 깔끔한 메일 제목 2가지
+- 30초 안에 읽히는 단정한 6줄 본문
+
+[지원 직무 &amp; 오늘 면접에서 나왔던 핵심 주제나 아쉬웠던 답변 1가지 붙여넣기]
+(여기에 오늘 면접 대화 중 기억나는 키워드 두세 개만 적어 넣으세요)</textarea>
           </article>
       </section>
     </main>
